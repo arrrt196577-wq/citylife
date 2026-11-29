@@ -1,0 +1,55 @@
+{
+  "asset": "路灯 v1",
+  "state": "on",
+  "paired_state": {
+    "state": "off",
+    "output": "Game/Assets/CityLife/Art/Props/streetlamp-off-v1.png",
+    "generation_record": "ArtSource/Drafts/streetlamp-off-v1.generation.json",
+    "usage": "两态共用画布尺寸、PPU 和接地点轴心，在同一 SpriteRenderer 上切换 Sprite。"
+  },
+  "created_date": "2026-11-28",
+  "tool": "image_gen.imagegen",
+  "mode": "built-in",
+  "use_case": "stylized-concept",
+  "output": "Game/Assets/CityLife/Art/Props/streetlamp-v1.png",
+  "sha256": "148d62ba22a2cf1a109b2d839e55dfd82465046600756f9edbabc46dd0ba699d",
+  "style_references": [
+    "Game/Assets/CityLife/Art/Props/Cafe/cafe_exterior_overlay.png",
+    "Game/Assets/CityLife/Art/Props/Cafe/cafe_furniture.png",
+    "Game/Assets/CityLife/Art/Props/Supermarket/supermarket_exterior_overlay.png"
+  ],
+  "prompt": "Use case: stylized-concept\nAsset type: one transparent PNG street lamp sprite for CityLife, a cozy low-resolution 2D pixel-art urban life simulation made in Unity.\nPrimary request: Draw ONE complete freestanding street lamp matching the existing CityLife café and supermarket pixel-art sprites visible in this conversation. Those images are STYLE REFERENCES only. Do not redraw any buildings or characters.\nSubject: a modest vintage neighborhood street lamp with a single square warm cream-yellow lantern centered on a tall narrow muted teal cast-iron post. A compact stepped dark teal roof cap, simple brass collar, clear square lantern divided by two slim frame bars, straight slim pole, and small stepped weighted foot. Restrained friendly everyday city design, readable at game scale.\nStyle/medium: genuine low-resolution hand-placed pixel sprite, matching the café's flat square pixels and economical detail, NOT an illustration with a pixel filter. Design on a strict 48 x 128 logical-pixel grid. Use uniform aligned square pixels, approximately 1 logical pixel dark outlines, flat clusters and only 2-3 tones per material. If an enlarged output is necessary, use only uniform integer nearest-neighbor scaling of this logical grid, no extra fine detail.\nComposition/framing: one centered isolated lamp, fully visible top cap through base, vertical post, frontal RPG view with a slight top-down view that reveals the roof top and foot top, consistent with the reference furniture. Compact silhouette approximately 26 logical pixels wide by 108 logical pixels high on a 48x128 logical canvas. Leave transparent padding on every side. No isometric rotation.\nColor palette: outlines #282b31; deep teal shadow #28474b, teal body #376b6d, teal highlight #598b88; brass #efbc72; lantern warm cream #f6deac and pale cream #fff0c6; restrained brown accents #68463d. Match the reference props' quiet low-saturation palette.\nLighting/mood: subtle upper-left material highlights. Warm illuminated glass indicated ONLY by solid cream pixel clusters contained inside the lantern; no bloom or external glow, no cast-light cone.\nScene/backdrop: actual RGBA transparency, entirely empty around the isolated object.\nConstraints: exactly ONE lamp; use no ground tile, no pavement, no grass, no background, no presentation board, no labels, no text, no watermark, no border, no duplicates. No soft shading, gradients, blur, antialiasing, painted texture, photographic lighting, drop shadow, aura or checkerboard drawn into the artwork. Keep every visible edge crisp and stepped. Deliver a clean production game sprite.",
+  "actual_output": {
+    "width": 1086,
+    "height": 1448,
+    "mode": "RGBA",
+    "transparent_background": true,
+    "postprocessing": "无；保留内置工具生成的原始 PNG 及 alpha。",
+    "logical_grid_note": "提示词中的 48×128 是绘制参考；实际输出为高分辨率 PNG，不作为严格低分辨率网格素材。"
+  },
+  "unity_import": {
+    "sprite_mode": "Single",
+    "pixels_per_unit": 192,
+    "filter_mode": "Point",
+    "mipmaps": false,
+    "texture_compression": "None",
+    "max_texture_size": 2048,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.0448895
+    },
+    "pivot_note": "以 alpha>=16 的可见主体底端 y=1383 确定接地点，避免极弱透明噪点影响轴心。",
+    "visible_bounds_alpha_threshold": 16,
+    "visible_bounds_top_left": [
+      419,
+      107,
+      668,
+      1383
+    ],
+    "visible_world_size_approx": [
+      1.3,
+      6.65
+    ],
+    "scene_placement": "未修改场景；在 SpriteRenderer 中使用 Pivot 作为 Sprite Sort Point。"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "asset": "路灯 v1：未亮灯形态",
+  "state": "off",
+  "created_date": "2026-11-28",
+  "tool": "image_gen.imagegen",
+  "mode": "built-in",
+  "use_case": "precise-object-edit",
+  "input": "Game/Assets/CityLife/Art/Props/streetlamp-v1.png",
+  "input_sha256": "148d62ba22a2cf1a109b2d839e55dfd82465046600756f9edbabc46dd0ba699d",
+  "output": "Game/Assets/CityLife/Art/Props/streetlamp-off-v1.png",
+  "sha256": "e6e77a842526159965769a1a3841a24ecd87f7d7368e43d1245659870e0a101b",
+  "prompt": "Use case: precise-object-edit\nAsset type: the UNLIT/OFF state of an existing Unity pixel-art street-lamp sprite.\nInput image 1 is the EDIT TARGET, not a loose reference. Edit this supplied image in place as precisely as possible. The existing image is the ON state. We need its matching OFF state for direct sprite swapping.\nPrimary request: switch off ONLY the two rectangular warm-yellow glass panes inside the lantern. Replace the self-lit cream/yellow glass fill with muted desaturated smoky blue-grey/green glass (#607c7a, #7e9490, dark #405c5e), with a faint non-emissive stepped pixel reflection near the upper left. No yellow light, white emissive patch, halo, glow or illumination. Keep all the teal metal bars over the glass.\nMandatory invariants: retain exactly the original 1086 x 1448 RGBA canvas, same transparent pixels and alpha channel outside the edited panes, same pixel coordinates, silhouette, dimensions, placement, pole length, metal shading, roof cap, frame bars, bottom trim, gold/brass collar, base, pixel grid and perspective. Do not redesign or redraw the lamp. Absolutely no changes below y=422 or above y=275 in source image coordinates. Only the pane interiors at approximately x=487..599,y=282..338 and x=487..599,y=352..410 may change. Everything outside those two pane interiors should remain identical to the original.\nStyle/medium: preserve existing restrained teal pixel art and hard stepped edges.\nBackground: preserve real transparent RGBA background. No ground, shadow, checkerboard, background fill, text, labels, extra objects or duplicated lamp.\nOutput: ONE complete OFF-state sprite only, precisely registered to input for seamless in-game on/off sprite switching.",
+  "actual_output": {
+    "width": 1086,
+    "height": 1448,
+    "mode": "RGBA",
+    "transparent_background": true,
+    "postprocessing": "无；保留内置工具生成的原始 PNG 及 alpha。",
+    "edit_note": "未亮灯玻璃为灰青色，无暖黄自发光。两态画布和导入参数完全一致，可见轮廓包围盒各边差异不超过 1 个原图像素。生成编辑在玻璃外仍有细微材质及 alpha 变化，非逐像素一致。"
+  },
+  "unity_import": {
+    "sprite_mode": "Single",
+    "pixels_per_unit": 192,
+    "filter_mode": "Point",
+    "mipmaps": false,
+    "texture_compression": "None",
+    "max_texture_size": 2048,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.0448895
+    },
+    "pivot_note": "与亮灯版共用接地点轴心，保持两态的画布、比例和定位一致，不按新图分别裁边或重算轴心。",
+    "visible_bounds_alpha_threshold": 16,
+    "visible_bounds_top_left": [
+      420,
+      106,
+      667,
+      1383
+    ],
+    "visible_world_size_approx": [
+      1.29,
+      6.65
+    ]
+  },
+  "paired_asset": {
+    "state": "on",
+    "path": "Game/Assets/CityLife/Art/Props/streetlamp-v1.png",
+    "generation_record": "ArtSource/Drafts/streetlamp-v1.generation.json",
+    "usage": "在同一 SpriteRenderer 上切换两态 Sprite；保持 Transform 不变，Sprite Sort Point 使用 Pivot。"
+  }
+}

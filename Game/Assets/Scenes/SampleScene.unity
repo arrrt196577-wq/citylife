@@ -234,7 +234,7 @@ Camera:
   m_RenderingPath: -1
   m_TargetTexture: {fileID: 0}
   m_TargetDisplay: 0
-  m_TargetEye: 0
+  m_TargetEye: 3
   m_HDR: 1
   m_AllowMSAA: 0
   m_AllowDynamicResolution: 0
@@ -999,7 +999,7 @@ BoxCollider2D:
   m_Offset: {x: 0.03125, y: 0.96875}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.07317073}
+    pivot: {x: 0.4, y: 0.07317073}
     oldSize: {x: 1.875, y: 2.5625}
     newSize: {x: 1.875, y: 2.5625}
     adaptiveTilingThreshold: 0.5
@@ -2238,7 +2238,7 @@ BoxCollider2D:
   m_Offset: {x: 0.03125, y: 0.96875}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.07317073}
+    pivot: {x: 0.6, y: 0.07317073}
     oldSize: {x: 1.875, y: 2.5625}
     newSize: {x: 1.875, y: 2.5625}
     adaptiveTilingThreshold: 0.5

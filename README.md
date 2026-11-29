@@ -22,6 +22,7 @@ CityLife 使用 Unity 作为游戏引擎，并用 C# 编写游戏逻辑。
 | --- | --- |
 | [ArtSource/Scripts/](ArtSource/Scripts/) | 能重复生成成品的绘图脚本。[咖啡厅生成脚本](ArtSource/Scripts/draw_cafe.py)输出室内底图、外观和家具图集，也可用 `--preview` 导出内外对照图。 |
 | [ArtSource/Originals/](ArtSource/Originals/) | Pixelorama 的 .pxo 等可编辑原稿，可按建筑或道具分子目录存放。 |
+| 路灯生成记录：[亮灯](ArtSource/Drafts/streetlamp-v1.generation.json)、[未亮灯](ArtSource/Drafts/streetlamp-off-v1.generation.json) | 路灯两态使用内置 imagegen 的完整提示词、原图校验值和 Unity 导入参数。未亮灯版由亮灯版编辑生成，灯罩为灰青色玻璃。 |
 | [ArtSource/Drafts/](ArtSource/Drafts/) | 角色草图、配色试稿、动画测试和场景规划草图。[小超市室内规划草稿](ArtSource/Drafts/supermarket-interior-layout-v1.png)展示货架和购物动线。[小超市室内外对照](ArtSource/Drafts/supermarket-inside-outside-v1.png)展示进店前后的画面。[第二版外观](ArtSource/Drafts/supermarket-exterior-v2.png)采用砖红平顶和沿街生鲜橱窗。[第二版室内预览](ArtSource/Drafts/supermarket-interior-layout-v2.png)展示浅色砖墙、地砖和六色选品地毯。 |
 | [初始房屋分层素材](ArtSource/Drafts/StarterHouse/) | 空房底图、床、餐桌、电视柜和电视分别为透明 PNG，按 16 PPU 使用。以 160 × 160 像素底图左上角为原点，床、餐桌、电视柜和电视的左上角分别为 `(24, 37)`、`(66, 80)`、`(106, 45)`、`(112, 35)`，电视绘制在柜子上方。 |
 
@@ -48,6 +49,8 @@ CityLife 使用 Unity 作为游戏引擎，并用 C# 编写游戏逻辑。
 | [Art/Characters/](Game/Assets/CityLife/Art/Characters/) | 女主角的正面站姿与四方向走路图集。 |
 | [Animations/Player/](Game/Assets/CityLife/Animations/Player/) | 主角 Animator Controller 与四方向走路、待机动画。 |
 | [Art/Props/](Game/Assets/CityLife/Art/Props/) | 招牌、售货机和家具等道具素材。 |
+| [Art/Props/streetlamp-v1.png](Game/Assets/CityLife/Art/Props/streetlamp-v1.png) | 路灯的亮灯形态，青绿色灯杆、黄铜饰环和暖黄灯罩。保留 1086 × 1448 px 透明原图，使用 192 PPU、Point 采样和底座接地点轴心，主体约高 6.65 世界单位。 |
+| [Art/Props/streetlamp-off-v1.png](Game/Assets/CityLife/Art/Props/streetlamp-off-v1.png) | 路灯的未亮灯形态，灰青色玻璃保留轻微反光。与亮灯形态共用画布尺寸、192 PPU、Point 采样和轴心 `{x: 0.5, y: 0.0448895}`，可在同一 SpriteRenderer 上切换。 |
 | [Art/Props/Cafe/](Game/Assets/CityLife/Art/Props/Cafe/) | 咖啡厅的室内底图、外观覆盖层和独立家具图集。精灵均使用 16 PPU，外观和家具按接地点与角色排序。 |
 | [Art/Props/Supermarket/](Game/Assets/CityLife/Art/Props/Supermarket/) | 小超市的室内底图、外观覆盖层和家具图集。三张图共用 448 × 384 px 画布和 16 PPU，家具按草稿原位切片。以底图中心为原点，外观覆盖层的局部 Y 为 `-5.8125`。 |
 | [Art/Props/Supermarket/V2/](Game/Assets/CityLife/Art/Props/Supermarket/V2/) | 第二版室内底图、外观覆盖层、购物车和选品地毯图集，均为 16 PPU。每块地毯为 104 × 15 px，轴心在下边中央。以底图中心为原点，左右列局部 X 为 `-5`、`5`，后、中、前排局部 Y 为 `4`、`0.75`、`-2.625`。 |
