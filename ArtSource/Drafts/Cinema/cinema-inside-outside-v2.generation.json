@@ -1,0 +1,61 @@
+{
+  "asset": "电影院室内外草稿 v2",
+  "created_date": "2026-12-02",
+  "tool": "image_gen.imagegen",
+  "mode": "built-in",
+  "use_case": "precise-object-edit",
+  "output": "ArtSource/Drafts/Cinema/cinema-inside-outside-v2.png",
+  "sha256": "fdda5dd0e159b42a38decdb0c5be887668063269260e1d69ff2c76926ac7c64f",
+  "edit_target": "ArtSource/Drafts/Cinema/cinema-inside-outside-v1.png",
+  "base_generation_record": "ArtSource/Drafts/Cinema/cinema-inside-outside-v1.generation.json",
+  "footprint": {
+    "measurement": "按外墙围合范围设计，门廊单独计量。",
+    "supermarket_prefab": "Game/Assets/CityLife/Art/Props/Supermarket/Market.prefab",
+    "pixels_per_unit": 16,
+    "supermarket_px": [
+      356,
+      219
+    ],
+    "cinema_target_px": [
+      448,
+      348
+    ],
+    "cinema_target_world_units": [
+      28,
+      21.75
+    ],
+    "planned_area_ratio": 1.999692
+  },
+  "layout": {
+    "interior": "一个连通的影院大厅。南侧沿街入口通往北墙中央的 SCREEN 入口。",
+    "posters": "入口两侧各挂两张电影介绍海报，分别为太空、森林、海岸和雨夜城市。",
+    "sales_counter": "右侧零食柜台沿南北方向摆放。顾客从左侧中央通道靠近，店员从北端进入右侧操作区。"
+  },
+  "prompt": "Use case: precise-object-edit\nImage 1 is the existing CityLife cinema exterior/interior comparison, and is the edit target. Make one coherent architectural change in the RIGHT-HAND cutaway only: it now represents the ground-floor cinema LOBBY, with a single entrance to the unseen theater. Preserve the complete left exterior design and artwork, including the navy roof, Art Deco marquee with the exact “CINEMA” lettering, posters, cream brick, exterior door and apron. Preserve the transparent canvas, equal scale and fully visible silhouettes, the rectangular outside wall outline in the right-hand view, the one existing south street entry and green doormat, the porch and both states' common baseline. Keep the 448 × 348 logical-pixel footprint. Orthographic, square-on CityLife 2D pixel art; vertical and horizontal walls, no perspective or isometric camera change.\nReplace the two entire visible auditoria in the upper right panel, including absolutely ALL seat rows, both white screens, curtains, central divider and the lower partition, with one continuous lobby. Extend the existing warm cream checker terrazzo all the way to the back wall, with an unobstructed central route and an understated wine-red runner leading up to the theater entry. There are NO seats or seating of any kind anywhere, and no visible screening room beyond the lobby. In the middle of the north wall, aligned with the south door/runner, install exactly ONE dark open theater portal with brass frame, a short threshold, and the small readable pixel sign “SCREEN” just above it. This single inner doorway and the original outer street entrance are the only walk-through openings. All remaining north-wall area is uninterrupted.\nOn that north wall mount four framed fictional film-introduction posters, two on each side of the inner doorway, evenly at human viewing height. Distinct poster artworks with small cream synopsis strips: teal planet and rocket, amber woodland lantern, deep blue coast and lighthouse, and purple evening city rain. Graphics should clearly read as flatter wall-hung posters with subtle one- or two-line synopsis marks and no illegible decorative headline text. Keep them well-lit with a discreet brass wall sconce if helpful. Do not depict glass doors or extra screens where the posters go. Keep a little open floor in front of the posters so characters can approach them.\nRetain a modest ticket booth on the left in the lower/middle lobby with a register and usable customer standing space. Replace the old horizontal popcorn and drinks sales stand with one attractive wine-red and brass LONG N–S CONCESSION COUNTER in the lower-right of the lobby. Its footprint is slim and explicitly vertical on the screen, parallel to the right wall; its long LEFT/WEST edge serves customers coming up the central aisle. The short SOUTH end touches the inside of the low south wall just east of the main entrance, as a wall-anchored counter, never covering the door opening. Its short NORTH end is open and well clear of other objects, allowing the employee to walk around the north tip to the wide empty staff strip between the counter and the east wall. Do not put an opaque tall display or decorative canopy over the countertop. Make the service direction legible with the cream counter top, a small dark POS terminal with screen facing east toward staff, a small card reader on the west edge, and some open work surface. Place a small glass popcorn warmer and compact drink dispenser on the far east back counter against the wall, keeping a person-width walkable strip between these and the main counter. A small popcorn icon, no new signage copy there. On the original ~1832×859 framing the right shop walls are x≈967–1779 and south wall y≈742; the main counter can be about x≈1495–1603, y≈505–741, with clear floor to each side.\nRetain the exact original view positions as closely as possible and keep the left exterior recognizable. Keep the original navy, wine-red, muted brass, and cream palette, stepped clusters, crisp hard pixel edges and shallow cutaway walls. Real transparent RGBA outside both states and between the two panels. No lobby chairs, benches or stools, no rope crossing the central path, no people, no labels outside the art, no new background, no street scenery, no borders, no annotations, no watermarks. Output the complete paired sprite as an image.",
+  "actual_output": {
+    "width": 1831,
+    "height": 859,
+    "mode": "RGBA",
+    "transparent_background": true,
+    "panel_order": [
+      "外观",
+      "室内"
+    ],
+    "visible_bounds_min_alpha": 128,
+    "visible_bounds_top_left_exclusive_max": {
+      "exterior": [
+        42,
+        94,
+        876,
+        812
+      ],
+      "interior": [
+        953,
+        114,
+        1793,
+        812
+      ]
+    },
+    "postprocessing": "保留内置工具生成的 PNG 及 alpha。"
+  }
+}

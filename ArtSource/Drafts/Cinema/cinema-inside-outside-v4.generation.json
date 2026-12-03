@@ -1,0 +1,67 @@
+{
+  "asset": "电影院室内外草稿 v4",
+  "created_date": "2026-12-02",
+  "tool": "image_gen.imagegen",
+  "mode": "built-in",
+  "use_case": "precise-object-edit",
+  "output": "ArtSource/Drafts/Cinema/cinema-inside-outside-v4.png",
+  "sha256": "f011a85c7e878dac909ccdadeb04619b6a6f40143e05c89ec4cb8e873de0892e",
+  "edit_target": "ArtSource/Drafts/Cinema/cinema-inside-outside-v3.png",
+  "base_generation_record": "ArtSource/Drafts/Cinema/cinema-inside-outside-v3.generation.json",
+  "footprint": {
+    "measurement": "按外墙围合范围设计，门廊单独计量。",
+    "supermarket_prefab": "Game/Assets/CityLife/Art/Props/Supermarket/Market.prefab",
+    "pixels_per_unit": 16,
+    "supermarket_px": [
+      356,
+      219
+    ],
+    "cinema_target_px": [
+      448,
+      348
+    ],
+    "cinema_target_world_units": [
+      28,
+      21.75
+    ],
+    "planned_area_ratio": 1.999692
+  },
+  "alignment": {
+    "purpose": "将室内南门、地垫和台阶整体向右移动，与室外南门、红毯和影厅入口共用中线。",
+    "guide_panel_offset_px": 916,
+    "measured_centers_top_left_px": {
+      "exterior_step": 458.75,
+      "interior_step": 1374.75,
+      "runner": 1375,
+      "screen": 1375.25
+    },
+    "max_center_spread_after_registration_px": 0.5
+  },
+  "prompt": "Use case: precise-object-edit\nImage 1 is the approved CityLife cinema draft and the only artwork to edit. Image 2 is a schematic registration guide for the entry axes and steps; it is not artwork. Do one very small precision correction in the bottom of the RIGHT panel only: align its south street entrance with the existing wine-red runner and the “SCREEN” portal directly above. The left exterior double door and porch step define the same local building center when the two views are overlaid. Leave the left view completely intact.\nOn Image 1 (1831×859), the red runner and interior SCREEN door are already centered at x≈1376, but the green mat and south step are visibly left-shifted, centered at x≈1359. Translate the ENTIRE right-hand south entry EAST/RIGHT by 17 pixels, toward x=1376, without moving it vertically or changing its width. Move its green mat, low cutaway south-wall opening, matching stone threshold/step and both of its dark vertical risers together as one unit. Put the new dark outer riser bounds near x=1322 and x=1430, so their midpoint and the new mat midpoint are exactly at x=1376. Open the low wall at that same center. Extend the existing wood/brick low-wall segment and apron to fill the old sliver on the left, and retouch the small strip on the right to meet the shifted step. Keep the same checker floor, materials, trim and subtle color. The long red carpet must extend straight down into the symmetrically centered green mat. The green mat should extend equally on each side of the runner. The cutaway south doorway and step must be centered directly on the red runner and SCREEN doorway, with equal-width wall/apron wings on either side. In Image 2, the two dashed blue lines show the relative entrance centers that must match; no dashed lines, colors, or graphics from the guide are part of the final artwork.\nThe only editable area is Image 1's right half near x=1280–1455, y=708–812. Hold the outside door, left art, right roofless footprint, back portal, all four posters, ticket booth and stanchion spacing, right snack counter, framing, wall/porch baselines, and the rest of the red carpet fixed. The rest is the approved version. Keep the CityLife pixel style and size. Deliver one complete two-view wide PNG with actual RGBA transparency outside the two sprites and in the gutter. No guide marks, captions, watermarks, or added objects.",
+  "actual_output": {
+    "width": 1831,
+    "height": 859,
+    "mode": "RGBA",
+    "transparent_background": true,
+    "panel_order": [
+      "外观",
+      "室内"
+    ],
+    "visible_bounds_min_alpha": 128,
+    "visible_bounds_top_left_exclusive_max": {
+      "exterior": [
+        37,
+        90,
+        881,
+        813
+      ],
+      "interior": [
+        951,
+        108,
+        1803,
+        813
+      ]
+    },
+    "postprocessing": "保留内置工具生成的 PNG 及 alpha。"
+  }
+}

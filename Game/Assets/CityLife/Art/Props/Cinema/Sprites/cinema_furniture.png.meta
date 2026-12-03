@@ -1,10 +1,19 @@
 fileFormatVersion: 2
-guid: db4c0b5e12e945f4f854dcf8cb0ad680
+guid: 0273c1a5b1fe78d47aa611d66987f924
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1871865239023510469
-    second: supermarket_selection_rugs_v2_0
+      213: -4739434425537041847
+    second: cinema_furniture_0
+  - first:
+      213: -2623434878395237816
+    second: cinema_furniture_1
+  - first:
+      213: 6992786440832457392
+    second: cinema_furniture_2
+  - first:
+      213: 7124074062716631473
+    second: cinema_furniture_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -49,7 +58,7 @@ TextureImporter:
   spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 0
-  alignment: 0
+  alignment: 9
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
@@ -115,159 +124,113 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: DairySelectionRug
+      name: ticket_booth
       rect:
         serializedVersion: 2
-        x: 92
-        y: 256
-        width: 104
-        height: 15
+        x: 1
+        y: 76
+        width: 98
+        height: 83
       alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData:
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 77012f4c15fa5354da8ece4d4380e51d
-      internalID: 714834183
+      spriteID: e918be60cb0f9fa49b7ad18102fcea35
+      internalID: 1587145967
       vertices: []
-      indices:
+      indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FrozenFoodSelectionRug
+      name: queue_barrier
       rect:
         serializedVersion: 2
-        x: 252
-        y: 256
-        width: 104
-        height: 15
+        x: 1
+        y: 42
+        width: 105
+        height: 31
       alignment: 9
-      pivot: {x: 0.5, y: 0}
+      pivot: {x: 0.5, y: 0.032258064}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData:
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f1847d2d17fdbe248857024bad0de6e7
-      internalID: 226319120
+      spriteID: 08d64328c29b67f439d99c47f991d8cf
+      internalID: -2109718404
       vertices: []
-      indices:
+      indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ProduceSelectionRug
+      name: concession_counter
       rect:
         serializedVersion: 2
-        x: 92
-        y: 204
-        width: 104
-        height: 15
+        x: 112
+        y: 5
+        width: 44
+        height: 154
       alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData:
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d163972cbf619c245bd1196eb55d2878
-      internalID: 1689414712
+      spriteID: b2d3100cb16e29647932528f969fe12f
+      internalID: 621606398
       vertices: []
-      indices:
+      indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BakerySelectionRug
+      name: concession_equipment
       rect:
         serializedVersion: 2
-        x: 252
-        y: 204
-        width: 104
-        height: 15
+        x: 165
+        y: 32
+        width: 47
+        height: 127
       alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      customData:
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cc422e625242f4d49876b372f05e1a81
-      internalID: 1256519987
+      spriteID: 03dfbbb67e1c5a743b8f67bacebb2103
+      internalID: -1324159916
       vertices: []
-      indices:
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: SnacksAndDrinksSelectionRug
-      rect:
-        serializedVersion: 2
-        x: 92
-        y: 150
-        width: 104
-        height: 15
-      alignment: 9
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData:
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 0476ea256b2279c4fb488b3c25a604d4
-      internalID: 1605123615
-      vertices: []
-      indices:
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: HouseholdGoodsSelectionRug
-      rect:
-        serializedVersion: 2
-        x: 252
-        y: 150
-        width: 104
-        height: 15
-      alignment: 9
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData:
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: d879f7c823b9ff14381746494a6fc318
-      internalID: -1403238776
-      vertices: []
-      indices:
+      indices: 
       edges: []
       weights: []
     outline: []
-    customData:
+    customData: 
     physicsShape: []
     bones: []
-    spriteID: 5cbc3e90ad8438046abe3253c18eb432
+    spriteID: 91656a4312a77694ea303a9e16f5c66a
     internalID: 0
     vertices: []
-    indices:
+    indices: 
     edges: []
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      BakerySelectionRug: 1256519987
-      DairySelectionRug: 714834183
-      FrozenFoodSelectionRug: 226319120
-      HouseholdGoodsSelectionRug: -1403238776
-      ProduceSelectionRug: 1689414712
-      SnacksAndDrinksSelectionRug: 1605123615
-  mipmapLimitGroupName:
+      concession_counter: 621606398
+      concession_equipment: -1324159916
+      queue_barrier: -2109718404
+      ticket_booth: 1587145967
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  userData:
-  assetBundleName:
-  assetBundleVariant:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

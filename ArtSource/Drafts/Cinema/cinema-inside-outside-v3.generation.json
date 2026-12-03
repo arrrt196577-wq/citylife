@@ -1,0 +1,66 @@
+{
+  "asset": "电影院室内外草稿 v3",
+  "created_date": "2026-12-02",
+  "tool": "image_gen.imagegen",
+  "mode": "built-in",
+  "use_case": "precise-object-edit",
+  "output": "ArtSource/Drafts/Cinema/cinema-inside-outside-v3.png",
+  "sha256": "41fb46bc5e2110fd06775c251f92d852b9b5d6fe28e4728eba0433dc2a1544b7",
+  "edit_target": "ArtSource/Drafts/Cinema/cinema-inside-outside-v2.png",
+  "base_generation_record": "ArtSource/Drafts/Cinema/cinema-inside-outside-v2.generation.json",
+  "footprint": {
+    "measurement": "按外墙围合范围设计，门廊单独计量。",
+    "supermarket_prefab": "Game/Assets/CityLife/Art/Props/Supermarket/Market.prefab",
+    "pixels_per_unit": 16,
+    "supermarket_px": [
+      356,
+      219
+    ],
+    "cinema_target_px": [
+      448,
+      348
+    ],
+    "cinema_target_world_units": [
+      28,
+      21.75
+    ],
+    "planned_area_ratio": 1.999692
+  },
+  "layout": "售票亭沿大厅纵向北移。排队栏与窗口之间留出站位，北侧海报前留出走道，队列右侧与中央通道相通。",
+  "revisions": [
+    {
+      "purpose": "从第二版向北平移售票亭和排队栏，拉开窗前间距。",
+      "prompt": "Use case: precise-object-edit\nImage 1 is the existing transparent two-view CityLife cinema sprite, and is the edit target. The one local change is in the LOWER LEFT of the RIGHT-HAND lobby panel: the small burgundy-and-brass TICKET BOOTH and the red-roped queue barrier in front of it are too close to the south/bottom wall. Vary their north–south positions only to make a walk-up standing area.\nRigidly translate the existing entire ticket booth straight NORTH, UP on the page, by about 88 pixels on this 1831 × 859 input. Keep its existing x position (approximately 1020–1191), width, height, south-facing ticket window, cash register, materials and pixel appearance. The roof crown should now be approximately y=474 and the bottom of the burgundy cabinet about y=622. Do not change the counter direction or move it sideways. Move the three gold queue stanchions and red rope straight up only about 26 pixels, keeping their existing x positions and their correct short relative height. Their highest tips should be near y=657 to 663 and their round feet should end around y=706 to 709. They are in FRONT/south of the booth, visibly separate from it. Because the booth moves farther north than the queue rails, show roughly 34–40 pixels of completely empty original cream checker tile between the booth's lower dark edge and the tops of the queue posts, with more free standing depth down to the bases. Keep a clear walking space between the stanchion feet and the south wall y≈740, and an open approach on the right/east side of the queue to the central aisle. A CityLife character must be able to reach and stand directly at the ticket window on the customer side. Do not depict any character.\nRebuild the floor vacated by the booth and barrier with matching uninterrupted cream checker tiles, matching their original size, phase, color and light. Draw the relocated booth and stanchions only once, with their existing subtle contact shadows at the new positions. Keep the whole left exterior, the legible CINEMA marquee, both silhouettes and shared porch baseline, the screen doorway and SCREEN lettering, all four poster frames and lights, the red runner, wall lines, doormat, front door and the right-hand popcorn and drink counters unchanged. Preserve the original cameras, framing and crisp pixel clusters. Actual RGBA alpha outside both building states and in the gutter. No red markup, labels, arrows, extra furniture, backdrop, or watermark. Deliver the full two-view image as the existing wide composition."
+    },
+    {
+      "purpose": "在草稿基础上将售票亭和排队栏向南回调，留出后墙海报前的通路。",
+      "prompt": "Use case: precise-object-edit\nImage 1 is the newest two-view CityLife cinema and the exact edit target. Image 2 is only an earlier version for comparison with the original too-low ticket booth. In Image 1 the booth was raised too far and now sits almost against the rear wall; gently re-center the booth and queue as a pair within the LEFT side of the visible tiled lobby. This is one small adjustment to two Y positions only.\nTranslate both the existing identical booth AND the existing rope barrier in Image 1 straight DOWN/SOUTH as a group by roughly two small checker tile rows (about 43–47 picture pixels). Preserve their x positions, proportions, cabinet orientation and the same clear vertical gap between them. Keep the current north-facing and south-facing attributes as drawn: the window stays facing the bottom of the page. The roof should then start roughly y=465–475 on the 1831×859 input and the base y=615–625, which is well above the booth's original position in Image 2. The stanchions should start around y=660–668 and their feet end around y=706–717. The rear wall floor line is at y=408, and the solid low front wall is at y=740. Show a visibly empty two-to-three tile strip of original floor behind the booth under the framed posters, two rows of floor between the window base and the front of the rope, and at least one tile of floor south of the queue. Keep the approach from the right side open. Repaint the former positions with the original checker floor.\nAll elements outside this local change stay in their exact arrangement, particularly the cinema exterior and CINEMA sign on the left, both outlines and porches, the SCREEN portal, all four posters and lighting, the red runner, the east concessions, the entrance and the cutaway front wall. Preserve the wide canvas, exact composition, crisp pixel materials and true empty RGBA transparency around both views. Keep exactly one ticket booth and the same three-post red rope. No people, captions, arrows, outlines, markup, or new objects."
+    }
+  ],
+  "actual_output": {
+    "width": 1831,
+    "height": 859,
+    "mode": "RGBA",
+    "transparent_background": true,
+    "panel_order": [
+      "外观",
+      "室内"
+    ],
+    "visible_bounds_min_alpha": 128,
+    "visible_bounds_top_left_exclusive_max": {
+      "exterior": [
+        39,
+        92,
+        881,
+        812
+      ],
+      "interior": [
+        952,
+        112,
+        1801,
+        813
+      ]
+    },
+    "postprocessing": "保留内置工具生成的 PNG 及 alpha。"
+  }
+}

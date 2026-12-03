@@ -1,0 +1,51 @@
+{
+  "asset": "CityLife 路边绿化",
+  "created_date": "2026-11-30",
+  "tool": "image_gen.imagegen",
+  "mode": "built-in",
+  "assets": [
+    {
+      "output": "Game/Assets/CityLife/Art/Props/Roads/roadside-shrubs-v1.png",
+      "prompt": "Use case: stylized-concept. Draw an original transparent sprite strip for CityLife, a cozy 2D pixel-art city life sim. Three separate roadside shrubs in a single horizontal row, well spaced with large clear gutters and baseline aligned: left a compact low rounded mound about 24 pixels wide by 20 high; center a wider organically shaped clump of three overlapping low domes about 36 by 21; right a neatly clipped low horizontal rectangular hedge with slightly rounded corners about 48 by 22. The sizes are logical sprite pixels, enlarged sharply in the output. Mildly elevated front view showing some top and shaded front as in a 16-PPU 2D tile game, no isometric rotation. Clear stepped silhouettes, solid deliberate 1–4 pixel clusters, concise linework, strong readable silhouettes, soft upper-left illumination and a darker bottom. Limited subdued olive and sage greens against dark grey-green outlines: #2E453B, #466248, #608052, #7E985D, #A4AC72. True clean transparency everywhere around each shrub. No pot, planter frame, tree trunk, soil, grass at the base, ground shadows, flowers, fruits, objects, text, borders, noise, gradients, blur, or watermarks. Each sprite should read distinctly when viewed very small.",
+      "canvas": [
+        128,
+        24
+      ],
+      "sprites": [
+        "Shrub_Round",
+        "Shrub_Cluster",
+        "Shrub_Hedge"
+      ],
+      "pivot": "BottomCenter",
+      "postprocessing": "按 Alpha 定位三个轮廓，最近邻降采样，将叶片色归并为五个色阶，保留透明背景。",
+      "sha256": "3352aa4e05f1fee7f94272ead592bd9731bd09ac9df0d83e2c0a18d496869740"
+    },
+    {
+      "output": "Game/Assets/CityLife/Art/Props/Roads/lawn-tiles-v1.png",
+      "prompt": "Use case: stylized-concept. Draw one seamless flat grass texture swatch for CityLife, a warm 2D pixel-art city life sim, to make mown roadside lawn ground tiles next to warm beige brick sidewalk and grey teal asphalt. One square seamless texture only, strict overhead view and green drawn edge to edge on the entire square. This is level grass underfoot: a continuous matte swath of restrained sage-olive green (#82995F), with a few tiny alternating pairs or triplets of pixel strokes and modest flat patches in closely related greens (#738B56 and #90A46A). Very low contrast and intentionally sparse details for a calm everyday street lawn, with long stretches of plain turf. True tiny 32×32 logical pixel art enlarged with nearest neighbor hard-edged square pixels, exact grid, only 3–4 solid colors, no gradients, no shadows, no anti-aliasing, no photographic texture, no noise, no checkerboard, no text, no frame, no borders or transition to soil, no paving, no flowers, no objects, no background; exactly one full-bleed green square. Keep matching uniform base color in the outermost 2 logical pixels so left/right and top/bottom can meet seamlessly.",
+      "canvas": [
+        136,
+        136
+      ],
+      "sprite_size": [
+        32,
+        32
+      ],
+      "sprites": "两块填充、四向直边、四向外角和四向内角。",
+      "pivot": "Center",
+      "postprocessing": "从生成底纹采样三个草色，生成裁边和转角的透明形状，让拼接边的像素保持一致。",
+      "sha256": "ced5fa64f7cf0eb1f6e066e3d79cac9b8d31c3df999a89604718a60a5eccdec1"
+    }
+  ],
+  "unity_import": {
+    "sprite_mode": "Multiple",
+    "pixels_per_unit": 16,
+    "filter_mode": "Point",
+    "mipmaps": false,
+    "texture_compression": "Uncompressed"
+  },
+  "unity_references": [
+    "DataProvider.md",
+    "EditorCommandLineArguments.html"
+  ]
+}

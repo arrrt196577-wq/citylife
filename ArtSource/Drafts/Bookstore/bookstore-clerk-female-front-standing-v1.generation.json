@@ -1,0 +1,28 @@
+{
+  "asset": "书店女店员正面站姿 v1",
+  "created_date": "2026-12-01",
+  "tool": "image_gen.imagegen",
+  "mode": "built-in",
+  "use_case": "stylized-concept",
+  "output": "ArtSource/Drafts/Bookstore/bookstore-clerk-female-front-standing-v1.png",
+  "sha256": "676078bdef2aa2b118819c8b2aeb38fc1c4a89f85fb16c78a86182ad02d32b3d",
+  "style_references": [
+    "ArtSource/Drafts/Supermarket/V1/supermarket-cashier-front-standing-v1.png",
+    "Game/Assets/CityLife/Art/Props/Bookstore/Sprites/bookstore_interior.png"
+  ],
+  "prompt": "Use case: stylized-concept\nAsset type: one transparent full-body front-facing idle character sprite draft for CityLife, a cozy 2D pixel-art city-life simulation.\nPrimary request: Create an original adult woman who works in the neighborhood bookstore. Image 1 is only a style, proportion and camera reference for an existing CityLife NPC. Use the same straight-on eyes, friendly chibi scale, large head about 42% of the figure's height, compact hands, and visible tops of both feet. The identity, hair, expression and outfit are new. Image 2 is only a palette reference from the finished shop, and no shop imagery should appear in the output.\nCharacter design: warm medium-brown complexion, rounded short dark-espresso curls with a simple side part and one tiny brass hair clip, unobtrusive round amber-tortoiseshell glasses with clear lenses and readable dark eyes, and a small welcoming smile. Practical warm bookstore outfit: muted plum knit cardigan with a few little ochre buttons, ivory crew-neck shirt, dark olive straight ankle-length trousers, and simple warm-brown loafers. She holds exactly one small closed moss-green paperback with a pale page edge naturally against her left hip (on the viewer's right). Her other arm is relaxed at her side. All these clothes read as calm, everyday bookseller workwear. Use no apron, work vest, uniform branding, lettering, or extraneous accessories.\nPose and framing: exactly one character, directly facing the viewer and standing upright and balanced, both shoes on a single horizontal baseline, knees and toes facing forward, centered on a 4:5 portrait canvas. Full hairstyle, hands and both shoes fully visible. Occupy roughly 80% of canvas height from crown to sole with broad clear transparent margins. Slight RPG overhead hint matches image 1, seeing a little of the hair crown and shoe tops. No angled or fashion pose, scenery, floor, background swatch, visual frame or cast shadow. Real transparent RGBA around the isolated sprite.\nArt: match the density and deliberately stepped, uniform square pixels of the reference, approximately a 34 by 76 logical-pixel figure centered in an enlarged preview. Use a thin crisp charcoal-plum outline, restrained flat clustered shades (two to four per fabric or hair region), a few brick-tone cheek and knit highlights, and gentle warm upper-left highlights. Keep pixel edges hard, with no antialiasing, tiny paint detail, gradients, blur, glows, watercolor, vector-like curves, smooth anime lines, or mock checkerboard. No labels, logo or watermark.",
+  "actual_output": {
+    "width": 1122,
+    "height": 1402,
+    "mode": "RGBA",
+    "transparent_background": true,
+    "visible_bounds_alpha_threshold": 128,
+    "visible_bounds_top_left_exclusive_max": [
+      301,
+      180,
+      808,
+      1286
+    ],
+    "postprocessing": "保留内置工具生成的 PNG 原图及 alpha。"
+  }
+}

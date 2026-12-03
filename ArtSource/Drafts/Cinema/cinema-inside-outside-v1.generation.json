@@ -1,0 +1,75 @@
+{
+  "asset": "电影院室内外草稿 v1",
+  "created_date": "2026-12-02",
+  "tool": "image_gen.imagegen",
+  "mode": "built-in",
+  "use_case": "stylized-concept",
+  "output": "ArtSource/Drafts/Cinema/cinema-inside-outside-v1.png",
+  "sha256": "38f3db780fdb48d9ffc0383f1ab40ff9cf3baffed3cdba82c065e0dc7e8da094",
+  "footprint": {
+    "measurement": "统一按建筑外墙围合范围计算，门廊单独计量。",
+    "supermarket_prefab": "Game/Assets/CityLife/Art/Props/Supermarket/Market.prefab",
+    "reference_shape": "取 LeftWall、RightWall、BackWall 和 Front Wall 碰撞框的外边缘。",
+    "pixels_per_unit": 16,
+    "supermarket_px": [
+      356,
+      219
+    ],
+    "cinema_target_px": [
+      448,
+      348
+    ],
+    "cinema_target_world_units": [
+      28,
+      21.75
+    ],
+    "planned_area_ratio": 1.999692
+  },
+  "style_references": [
+    "ArtSource/Drafts/Supermarket/V1/supermarket-inside-outside-v1.png",
+    "ArtSource/Drafts/Bookstore/bookstore-inside-outside-v1.png"
+  ],
+  "layout_guide": {
+    "image_role": "内置图像生成的第一张输入参考图，提供两种视图的外墙轮廓、门槛和分区位置。",
+    "logical_panel_size": [
+      512,
+      480
+    ],
+    "logical_footprint_top_left_exclusive_max": [
+      32,
+      69,
+      480,
+      417
+    ],
+    "generated_reference_scale": 2,
+    "south_entrance_center_x": 256,
+    "room_layout": "前厅位于南侧，售票柜台在左，爆米花与饮料柜台在右。北侧有两个影厅，各有独立入口和中央过道。"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: one paired exterior and cutaway interior environment draft for CityLife, a 2D pixel-art urban life-simulation game.\nPrimary request: Create an original neighborhood cinema with approximately twice the ground footprint of the existing supermarket. Show the same building twice at identical scale, CLOSED EXTERIOR on the LEFT, PLAYABLE CUTAWAY INTERIOR on the RIGHT. Both face the shared south/bottom edge.\nReference roles: Image 1 is the cinema's one-to-one layout guide. Trace its two equally sized building footprints, horizontal/vertical camera axes, shared porch baseline and centered south entrance positions. Relative to this sheet, each building rectangle from north wall to south wall is 448 logical pixels across and 348 deep, on equal 512-wide panels. Keep the interior outside wall outline in the same place as in Image 1 and use its lobby and room divisions. Redraw the rough flat guide as finished pixel art and remove its pale backplate. Image 2 (CityLife market) and Image 3 (CityLife bookstore) are visual references for the orthographic projection, palette restraint, square pixel clusters, door-and-prop scale and sprite treatment only. Use the slightly deeper footprints in Image 1. Do not redraw any shops or show a scale reference building.\nCamera and silhouette: exactly parallel vertical walls and flat horizontal lines in screen space, locked frontal top-down RPG view, like the shop sprites. No isometric/angled building, perspective convergence or exposed diagonal side wall. Flat rectangular building with modest roof overhang. Both panels match in width, visible wall limits, central entrance location and low exterior stone porch; the roof rises only a little above the north wall in the exterior. Two complete silhouettes centered in equal halves, ample transparent gutter and modest outer padding.\nExterior, left: a single-story neighborhood cinema with a large midnight-blue flat roof, dark wine-red trim, and warm cream-brick south facade with a little stepped Art Deco detailing. The entrance is on the centerline. Above the double glass doors is a strong stepped horizontal marquee with exactly “CINEMA” in large legible block pixel lettering, small amber bulb clusters and a restrained geometric motif. On each side of the doors are framed film posters made of abstract colored silhouettes with no written text. Pair of straightforward glass panes and cream-brick pilasters. Clear door threshold and low stone porch exactly at the guide location. Film venue at a glance, quiet urban scale.\nInterior, right: Same stone porch and sole centered exterior entrance at the bottom. Omit the roof and tall front facade to show all the rooms. The bottom third is a warmly lit shared lobby, with light warm terrazzo or checker tile, a left ticket counter, right popcorn and drinks counter, and generous clear floor from the south entrance. The backs of the counters have space for staff. The top two-thirds contain two adjacent screening rooms, one slightly wider on the left, separated by a continuous straight north–south wall. Each auditorium has one large blank pale silver screen flat against its NORTH wall, short deep red curtain wings, and five compact ranks of burgundy cinema seats all facing north toward that screen. Show seat backs as small discrete game props, the central walkable aisle and side aisle space, and a cross-aisle before the first row. A low horizontal cutaway partition separates both rooms from the lobby. The partition has exactly two visually open walk-through gaps, one into each screening room's aisle. Use dark blue carpet with thin wine-red aisle runners to distinguish the halls from the bright lobby. Keep the aisles clear and strip floor markings simple. No raised perspective, no raked floor geometry distorting the rectangle.\nColor and materials: deep navy slate, warm cream brick and terrazzo, burgundy cloth, muted ochre brass, and gentle neutral amber light. Readable high contrast even in the auditoria. Like the two game references, use true square stepped clusters, thin charcoal outlines and 2–4 deliberate flat tones per material; lighting indicated with hard pixel clusters. No painterly texture, smoothing, blurred effects, bloom, anti-aliasing or soft spotlights.\nOutput: one wide landscape transparent RGBA PNG as close to Image 1's wide aspect as possible. Only the two isolated states. Keep alpha clear in the gutter and outside both silhouettes. No panels/cards, legend, diagram lines, headings, people, streetscape, letters on posters, watermark, fake checkerboard, or extra scenes.",
+  "actual_output": {
+    "width": 1832,
+    "height": 859,
+    "mode": "RGBA",
+    "transparent_background": true,
+    "panel_order": [
+      "外观",
+      "室内"
+    ],
+    "visible_bounds_min_alpha": 128,
+    "visible_bounds_top_left_exclusive_max": {
+      "exterior": [
+        42,
+        97,
+        875,
+        811
+      ],
+      "interior": [
+        955,
+        118,
+        1791,
+        810
+      ]
+    },
+    "postprocessing": "保留内置工具生成的 PNG 原图及 alpha。"
+  }
+}
